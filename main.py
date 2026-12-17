@@ -97,7 +97,8 @@ config = types.GenerateContentConfig(
 )
 
 # User query
-user_query = "What is the status of order A999?"
+user_query = input("Enter your order ID: ")
+user_query = f"What is the status of order {user_query}?"
 
 # Send request to Gemini
 
