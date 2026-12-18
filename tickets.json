@@ -1,0 +1,100 @@
+[
+  {
+    "ticket_id": "T-101",
+    "subject": "Refund request for order A125",
+    "body": "Hi team, I received my order A125 a few days ago, but the item does not fit as expected. I would like to return my order and request a full refund.",
+    "customer_email": "priya.sharma@example.com",
+    "order_id": "A125"
+  },
+  {
+    "ticket_id": "T-102",
+    "subject": "Can I still get a refund for A128?",
+    "body": "Hello, I bought these headphones under order A128 a few weeks back, and they are still unused in the box. I no longer need them and wanted to ask for a refund.",
+    "customer_email": "kavya.nair@example.com",
+    "order_id": "A128"
+  },
+  {
+    "ticket_id": "T-103",
+    "subject": "Please cancel my order A124",
+    "body": "Hi, I accidentally placed order A124 with the wrong quantity. Since it has not shipped yet, can you please cancel my order and refund the payment?",
+    "customer_email": "aman.verma@example.com",
+    "order_id": "A124"
+  },
+  {
+    "ticket_id": "T-104",
+    "subject": "Checking refund status on cancelled order A127",
+    "body": "My order A127 shows cancelled in my account. Could you check if my refund still needs to be issued or confirm the billing status?",
+    "customer_email": "neha.kapoor@example.com",
+    "order_id": "A127"
+  },
+  {
+    "ticket_id": "T-105",
+    "subject": "Payment failed twice and worried about double charge",
+    "body": "When I tried to pay for a new order this morning, the payment failed twice with a bank error. Now I see two pending amounts on my card statement and I am worried I was charged twice. Please check this billing issue urgently.",
+    "customer_email": "meera.joshi@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "T-106",
+    "subject": "Where is my order A123?",
+    "body": "Hi support, my order A123 shows shipped, but I do not see a clear delivery date. When will my order arrive?",
+    "customer_email": "rahul.mehta@example.com",
+    "order_id": "A123"
+  },
+  {
+    "ticket_id": "T-107",
+    "subject": "Delayed delivery for order A126",
+    "body": "Hello, order A126 still has not arrived even though I expected it earlier today. Is there a delivery delay or can you share the latest delivery update?",
+    "customer_email": "rohan.das@example.com",
+    "order_id": "A126"
+  },
+  {
+    "ticket_id": "T-108",
+    "subject": "Order A129 arrived damaged",
+    "body": "I just unboxed order A129 and found a torn package with a cracked and leaking bottle inside. Please help me with a replacement or refund.",
+    "customer_email": "vikram.singh@example.com",
+    "order_id": "A129"
+  },
+  {
+    "ticket_id": "T-109",
+    "subject": "Defective item discovered in order A130",
+    "body": "Hi, order A130 was delivered as a gift a little over two weeks ago. When we opened it yesterday, the item inside was dented and defective. Can I still request a replacement or refund?",
+    "customer_email": "ananya.roy@example.com",
+    "order_id": "A130"
+  },
+  {
+    "ticket_id": "T-110",
+    "subject": "Mobile app crashes with error 500 at checkout",
+    "body": "Every time I tap Place Order in your Android app, it crashes immediately and displays error 500. I tried restarting my phone twice, and it keeps happening.",
+    "customer_email": "siddharth.iyer@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "T-111",
+    "subject": "Order tracking screen freezes for A124",
+    "body": "When I open order A124 in Chrome to view its details, the page freezes and turns into a blank screen. Could your team look into this bug?",
+    "customer_email": "aman.verma@example.com",
+    "order_id": "A124"
+  },
+  {
+    "ticket_id": "T-112",
+    "subject": "Download invoice button not loading for A125",
+    "body": "Hi, I need a copy of the invoice for order A125, but the download button on the page seems to be a broken button and gives a page error instead of loading the PDF.",
+    "customer_email": "priya.sharma@example.com",
+    "order_id": "A125"
+  },
+  {
+    "ticket_id": "T-113",
+    "subject": "Question about gift wrapping options",
+    "body": "Hello! Before I place an order for my sister's birthday next month, do you offer gift wrapping or personalized note cards?",
+    "customer_email": "divya.menon@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "T-114",
+    "subject": "How do I update my account email address?",
+    "body": "Hi, I recently switched to a new email address and would like to update my profile and stop receiving promotional newsletters. Could you guide me on how to do that?",
+    "customer_email": "karan.patel@example.com",
+    "order_id": null
+  }
+]
